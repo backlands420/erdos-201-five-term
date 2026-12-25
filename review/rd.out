@@ -1,0 +1,10 @@
+N=38 |set|=38 exact f5=26 claimed<=26 VERIFIED nodes=64176 t=0s
+N=42 |set|=42 exact f5=29 claimed<=29 VERIFIED nodes=202380 t=0s
+N=43 |set|=43 exact f5=30 claimed<=30 VERIFIED nodes=1637 t=0s
+N=44 |set|=44 exact f5=30 claimed<=30 VERIFIED nodes=175350 t=1s
+N=45 |set|=45 exact f5=31 claimed<=31 VERIFIED nodes=14324 t=0s
+N=46 |set|=46 exact f5=31 claimed<=31 VERIFIED nodes=163856 t=0s
+N=67 |set|=67 exact f5=45 claimed<=45 VERIFIED nodes=4502241 t=0s
+N=68 |set|=68 exact f5=46 claimed<=46 VERIFIED nodes=96647 t=0s
+N=69 |set|=70 exact f5=47 claimed<=47 VERIFIED nodes=6958441 t=2s
+N=94 |set|=95 exact f5=63 claimed<=63 VERIFIED nodes=36738776 t=11s
